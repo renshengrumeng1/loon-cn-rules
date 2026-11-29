@@ -5,7 +5,7 @@
 # 免责声明（源项目）：本项目仅用于学习交流，请在遵守所在地法律法规的前提下使用。
 # 本项目记录的 API 域名地址信息可以被任何人通过开发人员工具获取，没有经过逆向工程或网络攻击，不构成入侵计算机系统。
 # 请不要在中华人民共和国境内使用此项目。
-# 服务器每周自动更新，上次更新：2026-11-05 11:58 CST，共 233 条规则
+# 服务器每周自动更新，上次更新：2026-11-30 04:13 CST，共 238 条规则
 
 # ===== 拦截·定位与HTTPDNS (REJECT) (20) =====
 DOMAIN,httpdns.bilivideo.com,REJECT
@@ -29,13 +29,15 @@ IP-CIDR,118.89.204.198/23,REJECT,no-resolve
 IP-CIDR6,2402:4e00:1200:ed00:0:9089:6dac:96b6/40,REJECT,no-resolve
 IP-CIDR,119.29.29.98/32,REJECT,no-resolve
 
-# ===== 直连·视频CDN (DIRECT) (24) =====
+# ===== 直连·视频CDN (DIRECT) (26) =====
 DOMAIN-SUFFIX,bilivideo.com,DIRECT
 DOMAIN-SUFFIX,akamaized.net,DIRECT
 DOMAIN-SUFFIX,hdslb.com,DIRECT
 DOMAIN-SUFFIX,szbdyd.com,DIRECT
 DOMAIN-SUFFIX,zijieapi.com,DIRECT
 DOMAIN-SUFFIX,ecombdapi.com,DIRECT
+DOMAIN,dotsocr.xiaohongshu.com,DIRECT
+DOMAIN-SUFFIX,rednotecdn.com,DIRECT
 DOMAIN-SUFFIX,lf127.net,DIRECT
 DOMAIN-SUFFIX,hls3-akm.douyucdn.cn,DIRECT
 DOMAIN-SUFFIX,hlsa-akm.douyucdn.cn,DIRECT
@@ -55,7 +57,7 @@ DOMAIN,y.qq.com,DIRECT
 DOMAIN,china-img.soulapp.cn,DIRECT
 DOMAIN,img.soulapp.cn,DIRECT
 
-# ===== 归属地接口·走代理 (策略在 Loon 里选节点组) (189) =====
+# ===== 归属地接口·走代理 (策略在 Loon 里选节点组) (192) =====
 DOMAIN-SUFFIX,biliapi.net
 DOMAIN-SUFFIX,biliapi.com
 DOMAIN-SUFFIX,bilibili.com
@@ -104,6 +106,9 @@ DOMAIN-SUFFIX,snssdk.com
 DOMAIN-SUFFIX,toutiaoapi.com
 DOMAIN-SUFFIX,gifshow.com
 DOMAIN-SUFFIX,ksapisrv.com
+DOMAIN-SUFFIX,rednote.com
+DOMAIN-KEYWORD,rednote
+DOMAIN-SUFFIX,rnote.com
 DOMAIN-SUFFIX,xiaohongshu.com
 DOMAIN-KEYWORD,xiaohongshu
 IP-CIDR,114.55.236.88/32,no-resolve
