@@ -8402,7 +8402,7 @@ response if ${url} ~= /^https?:\/\/47\.110\.187\.87\/winterfell\/v2\/getIpByDoma
 
 # > Spotify
 # hostname = *-spclient.spotify.com, spclient.wg.spotify.com
-# [backup fix 2026-12-15] Spotify Protobuf script source returned 404, this entry disabled
+# [backup sync] script source dead (404), entry disabled
 
 
 # >>>>>>>>>>>>>>> ✅ T ✅ <<<<<<<<<<<<<<
@@ -8509,7 +8509,7 @@ http-response ^https?:\/\/m?api\.weibo\.c(n|om)\/2\/!\/client\/light_skin script
 http-response ^https?:\/\/new\.vip\.weibo\.c(n|om)\/littleskin\/preview script-path=https://raw.githubusercontent.com/zmqcherish/proxy-script/main/weibo_main.js, requires-body=true, timeout=60, tag=非会员设置tab皮肤
 
 # 解锁微博会员APP图标
-http-response ^https?:\/\/new\.vip\.weibo\.c(n|om)\/aj\/appicon\/list script-path=https://github.com/fmz200/wool_scripts/raw/main/Scripts/weibo/weibo_vip.js, requires-body=true, timeout=60, tag=解锁微博会员APP图标
+http-response ^https?:\/\/new\.vip\.weibo\.c(n|om)\/aj\/appicon\/list script-path=https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/weibo/weibo_vip.js, requires-body=true, timeout=60, tag=解锁微博会员APP图标
 
 # > 微信解除链接限制
 # hostname = weixin110.qq.com, security.wechat.com
