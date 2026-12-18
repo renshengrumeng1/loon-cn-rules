@@ -420,6 +420,13 @@
   "sha256": "a10131a49267ce2cdd17c7c4d783eb64c8aa943b83ee4dcadb846ccd2c4bbb1b"
  },
  {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/XiaojukejiCharge/XiaojukejiCharge_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/bunizao/Mirrored/main/Chores/js/XiaojukejiCharge_remove_ads.js",
+  "path": "backup/kelee-scripts/XiaojukejiCharge/XiaojukejiCharge_remove_ads.js",
+  "bytes": 2748,
+  "sha256": "a2fa5109ec7896dbbbbc6923dc6c7530aea7831adb84e8154792813a244b82c2"
+ },
+ {
   "kelee_url": "https://kelee.one/Resource/JavaScript/iMaiCai/iMaiCai_remove_ads.js",
   "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/iMaiCai/iMaiCai_remove_ads.js",
   "path": "backup/kelee-scripts/iMaiCai/iMaiCai_remove_ads.js",
@@ -453,5 +460,13 @@
   "path": "backup/kelee-scripts/mobileClouds/mobileClouds_remove_ads.js",
   "bytes": 1450,
   "sha256": "ec2ac94692a6d6ceee12251142ccf3e200a3a27f2335bd32fdc64239c395d798"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/Zip/DREAME/d6996fee95380affdf740ee44a85fbe9___UNI__EDB922E.zip",
+  "mirror": "https://raw.githubusercontent.com/luestr/ProxyResource/main/Resource/Zip/DREAME/d6996fee95380affdf740ee44a85fbe9___UNI__EDB922E.zip",
+  "path": "backup/kelee-zip/DREAME/d6996fee95380affdf740ee44a85fbe9___UNI__EDB922E.zip",
+  "bytes": 4647618,
+  "sha256": "3562b1cc7cdb67f225e1d73e032741a41ace4559b3dc5738a205af5b5d4bf5c2",
+  "md5": "e0cc9cb77d9e0cf275e41e73dba3f988"
  }
 ]
