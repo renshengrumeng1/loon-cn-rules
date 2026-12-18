@@ -1,0 +1,457 @@
+[
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/12306/12306_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/12306/12306_remove_ads.js",
+  "path": "backup/kelee-scripts/12306/12306_remove_ads.js",
+  "bytes": 1890,
+  "sha256": "22a825d8149d952dd9c6c1c5c96fa3f830a0ebba975f8fc402f55ad1f40d4a8a"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/AliYunDrive/AliYunDrive_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/AliYunDrive/AliYunDrive_remove_ads.js",
+  "path": "backup/kelee-scripts/AliYunDrive/AliYunDrive_remove_ads.js",
+  "bytes": 1204,
+  "sha256": "4909ecde19541ad5e83be296e87eab83e62ede4e710fceee3d59dc4cf11f3e38"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/AutoHome/AutoHome_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/AutoHome/AutoHome_remove_ads.js",
+  "path": "backup/kelee-scripts/AutoHome/AutoHome_remove_ads.js",
+  "bytes": 2505,
+  "sha256": "9ef33d57454935592032fe7d204a9fee555883b49f86d938942719d95a2035dd"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/BabyTree/BabyTree_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/BabyTree/BabyTree_remove_ads.js",
+  "path": "backup/kelee-scripts/BabyTree/BabyTree_remove_ads.js",
+  "bytes": 2344,
+  "sha256": "0159119e7b367400b85f8814eae93b5030f00bb51a5676e97c03056f3bca70ab"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/BaiduSearch/BaiduSearchHomePage_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/BaiduSearch/BaiduSearchHomePage_remove_ads.js",
+  "path": "backup/kelee-scripts/BaiduSearch/BaiduSearchHomePage_remove_ads.js",
+  "bytes": 23070,
+  "sha256": "a135cb358571270371159b1c1539e555f51c7e53d6531afc6b3687796df0b0d4"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/Baidu_input_method/Baidu_input_method_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/Baidu_input_method/Baidu_input_method_remove_ads.js",
+  "path": "backup/kelee-scripts/Baidu_input_method/Baidu_input_method_remove_ads.js",
+  "bytes": 1418,
+  "sha256": "4401933fa39f97c72711cf075c9caa8506be46e3fdbf0572d96ab9493aaf623b"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/Bixin/common_tab.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/Bixin/common_tab.js",
+  "path": "backup/kelee-scripts/Bixin/common_tab.js",
+  "bytes": 185530,
+  "sha256": "779cce9e7ca26323f8965b07412056e3f6d825b7a0e99e5d5707ebf24d6b898c"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/Bixin/my_page.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/Bixin/my_page.js",
+  "path": "backup/kelee-scripts/Bixin/my_page.js",
+  "bytes": 185527,
+  "sha256": "06eb371ea79bae01f6f0bcced91af0cd534312e5266586f17aa94bd69958f7ee"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/BooHee/BooHee_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/BooHee/BooHee_remove_ads.js",
+  "path": "backup/kelee-scripts/BooHee/BooHee_remove_ads.js",
+  "bytes": 363,
+  "sha256": "8b044d530e905fd358dbe155ec75aa8ee460450bed5bf8634556716d544ff388"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/CaixinMedia/CaixinMedia_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/CaixinMedia/CaixinMedia_remove_ads.js",
+  "path": "backup/kelee-scripts/CaixinMedia/CaixinMedia_remove_ads.js",
+  "bytes": 2450,
+  "sha256": "591a0e4aa1e5b6efb60a1d88fb9ef04e2d372cc4b2f3a8cc7d40f8abd6622ca5"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/Chelaile/Chelaile_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/Chelaile/Chelaile_remove_ads.js",
+  "path": "backup/kelee-scripts/Chelaile/Chelaile_remove_ads.js",
+  "bytes": 2921,
+  "sha256": "80b889b0fd9f45da4b3327d57bb9ad1809958c68478d1bdc4cc5a62ef9e69919"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/ColorfulClouds/ColorfulClouds_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/ColorfulClouds/ColorfulClouds_remove_ads.js",
+  "path": "backup/kelee-scripts/ColorfulClouds/ColorfulClouds_remove_ads.js",
+  "bytes": 1044,
+  "sha256": "51d20e0cd5f134603f541fdb7a05a3e9a259b8e3adece8347b90df237687c0a1"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/DjDuoDuo/DjDuoDuo_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/DjDuoDuo/DjDuoDuo_remove_ads.js",
+  "path": "backup/kelee-scripts/DjDuoDuo/DjDuoDuo_remove_ads.js",
+  "bytes": 213381,
+  "sha256": "6357b9dd30b48b64e24d206763e8276ac28b4e2a88c0435116eda42fdecda9e6"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/Douyu/Douyu_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/Douyu/Douyu_remove_ads.js",
+  "path": "backup/kelee-scripts/Douyu/Douyu_remove_ads.js",
+  "bytes": 1207,
+  "sha256": "92c8426b0229a89e22277c7f8ca1ff71ad1900e8786cb9f24845491393612b1a"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/DubbingShow/DubbingShow_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/DubbingShow/DubbingShow_remove_ads.js",
+  "path": "backup/kelee-scripts/DubbingShow/DubbingShow_remove_ads.js",
+  "bytes": 691,
+  "sha256": "00b312e3ed559cfcda15cb43e637c94d6293ad3cb34b2c5d23d9bd330668fe52"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/FlyerTea/FlyerTea_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/FlyerTea/FlyerTea_remove_ads.js",
+  "path": "backup/kelee-scripts/FlyerTea/FlyerTea_remove_ads.js",
+  "bytes": 1660,
+  "sha256": "096bf18999cb7071083a09b8a054087fb91a9872753ed5b64cafb151c0eee087"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/HUPU/HUPU_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/HUPU/HUPU_remove_ads.js",
+  "path": "backup/kelee-scripts/HUPU/HUPU_remove_ads.js",
+  "bytes": 1457,
+  "sha256": "43ec9962925a76ca49cf1491a73430bd1b7fc3ef206de50eb0083c75b69865a6"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/IThome/IThome_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/IThome/IThome_remove_ads.js",
+  "path": "backup/kelee-scripts/IThome/IThome_remove_ads.js",
+  "bytes": 3099,
+  "sha256": "3008c1a2831ec084c07e44c2219ee8776aefb45a9b4053da675fde6701caa141"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/JD/JD_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/JD/JD_remove_ads.js",
+  "path": "backup/kelee-scripts/JD/JD_remove_ads.js",
+  "bytes": 6827,
+  "sha256": "c029c4151fe73b3a6f660d0933393d1b6afd1969651f01a88d5a357abfdd7cb4"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/KebidaDushu/KebidaDushu_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/KebidaDushu/KebidaDushu_remove_ads.js",
+  "path": "backup/kelee-scripts/KebidaDushu/KebidaDushu_remove_ads.js",
+  "bytes": 7591,
+  "sha256": "dbd6c116bf2540554ae3b452b1483c2ce3cc9ceee896ffb56f6f0372ff0089d2"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/KuaiKanComic/KuaiKanComic_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/KuaiKanComic/KuaiKanComic_remove_ads.js",
+  "path": "backup/kelee-scripts/KuaiKanComic/KuaiKanComic_remove_ads.js",
+  "bytes": 2424,
+  "sha256": "e9f4e623df954abbaa76b3e67059b370d7df97e71c16067fc5014d2c1a81a911"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/MKZ/MKZ_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/MKZ/MKZ_remove_ads.js",
+  "path": "backup/kelee-scripts/MKZ/MKZ_remove_ads.js",
+  "bytes": 249,
+  "sha256": "b3d570b03982fd706501218fdd9e6371f5bf0dd4d9e764e26a5accc4a7b6820b"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/MaiMai/MaiMai_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/MaiMai/MaiMai_remove_ads.js",
+  "path": "backup/kelee-scripts/MaiMai/MaiMai_remove_ads.js",
+  "bytes": 716,
+  "sha256": "e941215a83fa4b06cef7e5931776cef1ac777d0e3e0273b6674b7897f20e9466"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/MeituMYXJ/MeituMYXJ_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/MeituMYXJ/MeituMYXJ_remove_ads.js",
+  "path": "backup/kelee-scripts/MeituMYXJ/MeituMYXJ_remove_ads.js",
+  "bytes": 690,
+  "sha256": "9a50669b814eedd82eb9b73518089547bc7b9c5388dc4e441dfc9f155c55fc61"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/MotorFans/MotorFans_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/MotorFans/MotorFans_remove_ads.js",
+  "path": "backup/kelee-scripts/MotorFans/MotorFans_remove_ads.js",
+  "bytes": 4181,
+  "sha256": "f464b6e3853433ae5fb5667c9b17b0333cffdc0c24014b7607fde6d39823f16d"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/NetEaseGodlike/NetEaseGodlike_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/NetEaseGodlike/NetEaseGodlike_remove_ads.js",
+  "path": "backup/kelee-scripts/NetEaseGodlike/NetEaseGodlike_remove_ads.js",
+  "bytes": 4667,
+  "sha256": "8e6d18a4deaef423190f51e9cb91c643ece48cd773d07c29357ed8384773bef6"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/NeteaseCloudMusic/NeteaseCloudMusic_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/NeteaseCloudMusic/NeteaseCloudMusic_remove_ads.js",
+  "path": "backup/kelee-scripts/NeteaseCloudMusic/NeteaseCloudMusic_remove_ads.js",
+  "bytes": 17392,
+  "sha256": "20c13c7c598b8e59058493e2143d5c62d27ce6ac2917d04c400fa16caa092528"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/NeteaseNews/NeteaseNews_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/NeteaseNews/NeteaseNews_remove_ads.js",
+  "path": "backup/kelee-scripts/NeteaseNews/NeteaseNews_remove_ads.js",
+  "bytes": 971,
+  "sha256": "9f03b3b39c8b6d576b1ac18cd098ef5fd08c17fb2be9044f94344ea3a3ff4b8b"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/PICC_Insurance/PICC_Insurance_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/PICC_Insurance/PICC_Insurance_remove_ads.js",
+  "path": "backup/kelee-scripts/PICC_Insurance/PICC_Insurance_remove_ads.js",
+  "bytes": 596,
+  "sha256": "c9783faae5d4d945eafc44913ce55c26c1bf827f3145b5c5dd1b2daf4e13ffb8"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/PinDuoDuo/PinDuoDuo_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/PinDuoDuo/PinDuoDuo_remove_ads.js",
+  "path": "backup/kelee-scripts/PinDuoDuo/PinDuoDuo_remove_ads.js",
+  "bytes": 2475,
+  "sha256": "63af2e44da24da11f5c1bc930aefdcef2ce16aa65293be3e80ba8520d46e9c58"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/PuPuMall/PuPuMall_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/PuPuMall/PuPuMall_remove_ads.js",
+  "path": "backup/kelee-scripts/PuPuMall/PuPuMall_remove_ads.js",
+  "bytes": 1750,
+  "sha256": "76659d365b0da3eef1ef54cde44254f9d951799138af52a3edeea2e29a43f83f"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/Qbb/homepage.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/Qbb/homepage.js",
+  "path": "backup/kelee-scripts/Qbb/homepage.js",
+  "bytes": 371266,
+  "sha256": "777c52e0bb54ff3982350f826bc9a3cdbddc74538c6411e87cd050e775e7548a"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/Qbb/my.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/Qbb/my.js",
+  "path": "backup/kelee-scripts/Qbb/my.js",
+  "bytes": 371270,
+  "sha256": "11f97d5614fa9e1476f0f0993908cff31cc6137a7b10d2bbf2be10f0b28210ab"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/RedPaper/RedPaper_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/RedPaper/RedPaper_remove_ads.js",
+  "path": "backup/kelee-scripts/RedPaper/RedPaper_remove_ads.js",
+  "bytes": 15186,
+  "sha256": "f7b637c9c738b18f72dd61824e25b06dad7d55553de204daad0dddd675a74f0c"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/RiskBird/RiskBird_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/RiskBird/RiskBird_remove_ads.js",
+  "path": "backup/kelee-scripts/RiskBird/RiskBird_remove_ads.js",
+  "bytes": 166,
+  "sha256": "56a1c10a6422423845a8486fbc5deff60f37e6aa9e40fc439317e7e2c57fc9e2"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/ShoujiDesk/base_init.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/ShoujiDesk/base_init.js",
+  "path": "backup/kelee-scripts/ShoujiDesk/base_init.js",
+  "bytes": 54278,
+  "sha256": "d588c5dae21ce09cb39617aa7abbd01cf976ec148083b45fc261fccccd67d68d"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/ShuQiCenterReader/ShuQiCenterReader_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/ShuQiCenterReader/ShuQiCenterReader_remove_ads.js",
+  "path": "backup/kelee-scripts/ShuQiCenterReader/ShuQiCenterReader_remove_ads.js",
+  "bytes": 474,
+  "sha256": "aae03c4a577abdd6a9a77069ce6d16b327e5821afc6a85c8b689dcddf1b5f976"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/SodaMusic/SodaMusic_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/SodaMusic/SodaMusic_remove_ads.js",
+  "path": "backup/kelee-scripts/SodaMusic/SodaMusic_remove_ads.js",
+  "bytes": 989,
+  "sha256": "f7a929bfe291b2433db14a2a7ef99b38e92b1f21eaed847e05cc803269eddb93"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/Soul/Soul_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/Soul/Soul_remove_ads.js",
+  "path": "backup/kelee-scripts/Soul/Soul_remove_ads.js",
+  "bytes": 1740,
+  "sha256": "5a9a02b54668a58dbe2942d39eca12612b2f4669a6cd4fe2847032cbea753d0a"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/Spotify/Spotify_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/Spotify/Spotify_remove_ads.js",
+  "path": "backup/kelee-scripts/Spotify/Spotify_remove_ads.js",
+  "bytes": 9389,
+  "sha256": "198cb5869d9710c56ed1945156c8f6227fdf9d19da38ee1c8870f4d72f26c6c8"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/TV_Assistant/TV_Assistant_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/TV_Assistant/TV_Assistant_remove_ads.js",
+  "path": "backup/kelee-scripts/TV_Assistant/TV_Assistant_remove_ads.js",
+  "bytes": 224,
+  "sha256": "a957df12593369f6ce111a79619ba88cdad4870aa18b639ff1942a92d441bb18"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/Taobao/Taobao_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/Taobao/Taobao_remove_ads.js",
+  "path": "backup/kelee-scripts/Taobao/Taobao_remove_ads.js",
+  "bytes": 3181,
+  "sha256": "3ccb2093683d84a0085a24506fb04d3ac87713e8e1bade764711816e8908d903"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/Tieba/tieba-proto.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/Tieba/tieba-proto.js",
+  "path": "backup/kelee-scripts/Tieba/tieba-proto.js",
+  "bytes": 97577,
+  "sha256": "2ab9006be369e1083072ec49f4163245d8c385b0f3acc40910c2922454ebbd78"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/Uki/Uki_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/Uki/Uki_remove_ads.js",
+  "path": "backup/kelee-scripts/Uki/Uki_remove_ads.js",
+  "bytes": 945,
+  "sha256": "af15371ec2946805b9f3f2af8a13f807434a05166e4f76178a8e28fdf645b720"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/Umetrip/Umetrip_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/Umetrip/Umetrip_remove_ads.js",
+  "path": "backup/kelee-scripts/Umetrip/Umetrip_remove_ads.js",
+  "bytes": 176,
+  "sha256": "c85b417e388f8fc8bbb0eb396db4869abe6a51e078a6148baa41bea379b5e2b5"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/Weibo/Weibo_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/Weibo/Weibo_remove_ads.js",
+  "path": "backup/kelee-scripts/Weibo/Weibo_remove_ads.js",
+  "bytes": 56702,
+  "sha256": "026ccd766a53f744c2bf2aad93c4deb6f207defe4daf973178bb3e4193c997fb"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/Weidian/getAppConfig.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/Weidian/getAppConfig.js",
+  "path": "backup/kelee-scripts/Weidian/getAppConfig.js",
+  "bytes": 282396,
+  "sha256": "5dfa32387cc7d12bf1bb517067b2abc8a2e4d3eb83049c98cdcafed2857b24b1"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/Weidian/wallet.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/Weidian/wallet.js",
+  "path": "backup/kelee-scripts/Weidian/wallet.js",
+  "bytes": 282398,
+  "sha256": "58668f38684df224e19d4f9c78e37c29c13c151359e1d9ea03f1138d0ab32b02"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/WexinMiniPrograms/FamilyMart/FamilyMart.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/WexinMiniPrograms/FamilyMart/FamilyMart.js",
+  "path": "backup/kelee-scripts/WexinMiniPrograms/FamilyMart/FamilyMart.js",
+  "bytes": 99,
+  "sha256": "e25457f43eacfbf27ca8229445e69f60f7562ece723b5ebaf07969c0ebf75e1c"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/WexinMiniPrograms/M_Stand/M_Stand.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/WexinMiniPrograms/M_Stand/M_Stand.js",
+  "path": "backup/kelee-scripts/WexinMiniPrograms/M_Stand/M_Stand.js",
+  "bytes": 498,
+  "sha256": "5d6f163842ce53eb034fa01c244f6482fedd2f5d56b7c206c25d6f11c21e805f"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/WexinMiniPrograms/T3/T3.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/WexinMiniPrograms/T3/T3.js",
+  "path": "backup/kelee-scripts/WexinMiniPrograms/T3/T3.js",
+  "bytes": 91,
+  "sha256": "ab1ca9af4dd9b294f585335856de51d6df2b61c31d9a3d1982a5b091355da25a"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/WexinMiniPrograms/alittle-tea/alittle-tea.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/WexinMiniPrograms/alittle-tea/alittle-tea.js",
+  "path": "backup/kelee-scripts/WexinMiniPrograms/alittle-tea/alittle-tea.js",
+  "bytes": 88,
+  "sha256": "c765215071712fa0c0c0ef3719263fff81d4a1ce0189f8bc0861aa721657a44c"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/WexinMiniPrograms/chayanyuese/chayanyuese_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/WexinMiniPrograms/chayanyuese/chayanyuese_remove_ads.js",
+  "path": "backup/kelee-scripts/WexinMiniPrograms/chayanyuese/chayanyuese_remove_ads.js",
+  "bytes": 331,
+  "sha256": "4b7f857caa810648f7be584e916ceffb9c12dd3b2ce7766ed5bd605646e2a4d1"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/WexinMiniPrograms/coco/coco.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/WexinMiniPrograms/coco/coco.js",
+  "path": "backup/kelee-scripts/WexinMiniPrograms/coco/coco.js",
+  "bytes": 145,
+  "sha256": "dc9a1915eed8f6f760a8f3a03f5e2f5a0f346373693ae4ac2e0c5dbd90fd46b3"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/WexinMiniPrograms/ems/ems.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/WexinMiniPrograms/ems/ems.js",
+  "path": "backup/kelee-scripts/WexinMiniPrograms/ems/ems.js",
+  "bytes": 196,
+  "sha256": "2208e4945d8781e5bc9d20a436fc141629a7e4dc9fd516f9fe917196010cf5bc"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/WexinMiniPrograms/kff/kff.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/WexinMiniPrograms/kff/kff.js",
+  "path": "backup/kelee-scripts/WexinMiniPrograms/kff/kff.js",
+  "bytes": 1169,
+  "sha256": "8453c73e9412fd99396afbfea14e7d26c46936da1650603b6f2433cda18cbf2c"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/WexinMiniPrograms/lawson/lawson.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/WexinMiniPrograms/lawson/lawson.js",
+  "path": "backup/kelee-scripts/WexinMiniPrograms/lawson/lawson.js",
+  "bytes": 145,
+  "sha256": "3d57d6ae9070934eef3513e2a4b640fad9dd5076fbbc6c471994bd3d790068f1"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/WexinMiniPrograms/ming/ming.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/WexinMiniPrograms/ming/ming.js",
+  "path": "backup/kelee-scripts/WexinMiniPrograms/ming/ming.js",
+  "bytes": 84,
+  "sha256": "bd0f4e67ae73fdd083b10c1e802912d8c9ade1b2b14a0dead865d7af0b90d991"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/WexinMiniPrograms/qingju/qingju.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/WexinMiniPrograms/qingju/qingju.js",
+  "path": "backup/kelee-scripts/WexinMiniPrograms/qingju/qingju.js",
+  "bytes": 106,
+  "sha256": "8664e7a22b21aaa8546ec167e3a43fee7ebd2c00552a126212720b09a4819bf8"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/WexinMiniPrograms/xiaotucc/xiaotucc.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/WexinMiniPrograms/xiaotucc/xiaotucc.js",
+  "path": "backup/kelee-scripts/WexinMiniPrograms/xiaotucc/xiaotucc.js",
+  "bytes": 356,
+  "sha256": "a10131a49267ce2cdd17c7c4d783eb64c8aa943b83ee4dcadb846ccd2c4bbb1b"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/iMaiCai/iMaiCai_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/iMaiCai/iMaiCai_remove_ads.js",
+  "path": "backup/kelee-scripts/iMaiCai/iMaiCai_remove_ads.js",
+  "bytes": 222,
+  "sha256": "f186eb3760ab578964cf713104a2a563c2b9365cb2e23311f165537de3fc8b06"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/iWallBiZhi/core_initialize.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/iWallBiZhi/core_initialize.js",
+  "path": "backup/kelee-scripts/iWallBiZhi/core_initialize.js",
+  "bytes": 207344,
+  "sha256": "85bb24cccb37499fe8c4e334a61b3c8b5a6485bb167a33141879e46ee0a3f531"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/iWallBiZhi/landing.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/iWallBiZhi/landing.js",
+  "path": "backup/kelee-scripts/iWallBiZhi/landing.js",
+  "bytes": 207119,
+  "sha256": "66aec750fd71c6de8100e26789080efc736c3592f982cfb6703cdb13e96af1db"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/iWallBiZhi/landing_initialize.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/iWallBiZhi/landing_initialize.js",
+  "path": "backup/kelee-scripts/iWallBiZhi/landing_initialize.js",
+  "bytes": 207130,
+  "sha256": "e799e430ef3f751c686a4cf3df5d8dc2ab7c7b81170f3feb08e6ee45452762e9"
+ },
+ {
+  "kelee_url": "https://kelee.one/Resource/JavaScript/mobileClouds/mobileClouds_remove_ads.js",
+  "mirror": "https://raw.githubusercontent.com/kobelalala/adblock-scripts/main/Resource/kelee/JavaScript/mobileClouds/mobileClouds_remove_ads.js",
+  "path": "backup/kelee-scripts/mobileClouds/mobileClouds_remove_ads.js",
+  "bytes": 1450,
+  "sha256": "ec2ac94692a6d6ceee12251142ccf3e200a3a27f2335bd32fdc64239c395d798"
+ }
+]
