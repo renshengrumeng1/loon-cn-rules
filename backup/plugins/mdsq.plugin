@@ -1,0 +1,18 @@
+#!name= 麻豆传媒
+#!author= Yu9191
+#!homepage= https://t.me/Jsforbaby
+#!desc= 解锁站内所有付费及会员视频，直接播放，广告及个人页面未作任何处理，自选跳转播放器，默认Safari
+#!openUrl= https://IIlIIlIIIl.llIlI.lI
+#!icon=https://raw.githubusercontent.com/LovedGM/Quantumult-X-TuBiao/main/md.png
+#!date = 2025.4.9
+
+[Argument]
+Player = select,"Safari","Forward","Filebar","SenPlayer","yyb","yybx","Alook","Stay",tag=播放器,desc=选择你要使用的播放器
+
+[Script]
+
+http-response https://d1skbu98kuldnf.cloudfront.net/api/app/media/play script-path= https://raw.githubusercontent.com/LovedGM/Task/refs/heads/main/md.js, requires-body=true, timeout=10, tag=麻豆传媒, argument=[{Player}]
+
+[MITM]
+
+hostname = *.cloudfront.net
