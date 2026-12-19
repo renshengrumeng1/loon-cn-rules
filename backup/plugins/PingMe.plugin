@@ -1,0 +1,12 @@
+#!name=PingMe 每日签到与视频奖励
+#!desc=PingMe 每日签到与5次视频奖励（自有仓库备份版，脚本已改名 pingme.js）
+#!author=TG@ZenMoFiShi
+#!homepage=https://github.com/ZenmoFeiShi/Qx
+
+[Script]
+http-request ^https:\/\/api\.pingmeapp\.net\/app\/(queryBalanceAndBonus|getProfile|getInviteCode|queryInviteInfo) script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/pingme.js, tag=PingMe获取Cookie, enabled=true
+http-response ^https:\/\/api\.pingmeapp\.net\/app\/getInviteCode script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/pingme.js, requires-body=true, tag=PingMe获取Cookie2, enabled=true
+cron "25 8 * * *" script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/pingme.js, timeout=300, tag=PingMe签到与5次视频, enabled=true
+
+[MITM]
+hostname = api.pingmeapp.net
