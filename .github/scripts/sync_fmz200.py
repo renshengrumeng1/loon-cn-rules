@@ -24,6 +24,9 @@ import time
 import urllib.error
 import urllib.request
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from js_selfhost import rewrite_js_refs
+
 ROOT = pathlib.Path(os.environ.get("REPO_ROOT", ".")).resolve()
 
 FILES = [
@@ -117,6 +120,10 @@ def main():
             except RuntimeError as e:
                 print(f"FAILED {f['name']}: {e}; old backup kept")
                 return 1
+        if f["name"] == "blockAds.plugin":
+            text, n_js, js_failed = rewrite_js_refs(text, ROOT)
+            print(f"js self-host: {n_js} refs point at own repo, "
+                  f"{len(js_failed)} mirror failures kept upstream")
         # point update URL at the backup itself
         text = re.sub(r"(?m)^#!raw-url=.*$",
                       "#!raw-url=" + BACKUP_RAW.format(name=f["name"]), text)
