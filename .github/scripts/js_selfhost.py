@@ -58,6 +58,8 @@ def rewrite_js_refs(text, root):
                    for ln in text.splitlines())
         if not live:
             continue
+        if url in mapping and not (js_dir / mapping[url]).exists():
+            del mapping[url]  # mapping survived but mirror file lost; re-mirror
         if url not in mapping:
             try:
                 data = _fetch(url)
