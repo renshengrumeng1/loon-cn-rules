@@ -3,11 +3,11 @@
 #!icon=https://github.com/Toperlock/Quantumult/raw/main/icon/Doraemon/Doraemon-1094.png
 
 [Script]
-response if ${url} ~= /^https?:\/\/www\.mrds66\.com(?!.*\.(css|js|png|jpe?g|gif|webp|svg|ico|woff2?|ttf|eot|mp[34]|webm|m3u8|ts|json|xml|txt))/i then script("https://raw.githubusercontent.com/Yuheng0101/X/main/Scripts/Chigua/Chigua_Clean.js") with tag="Chigua_Clean", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/www\.mrds66\.com(?!.*\.(css|js|png|jpe?g|gif|webp|svg|ico|woff2?|ttf|eot|mp[34]|webm|m3u8|ts|json|xml|txt))/i then script("https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/Chigua_Clean.js") with tag="Chigua_Clean", timeout=60, requires_body=true
 
-response if ${url} ~= /^https?:\/\/hl365\.com(?!.*\.(css|js|png|jpe?g|gif|webp|svg|ico|woff2?|ttf|eot|mp[34]|webm|m3u8|ts|json|xml|txt))/i then script("https://raw.githubusercontent.com/Yuheng0101/X/main/Scripts/Chigua/Chigua_Clean.js") with tag="Chigua_Clean", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/hl365\.com(?!.*\.(css|js|png|jpe?g|gif|webp|svg|ico|woff2?|ttf|eot|mp[34]|webm|m3u8|ts|json|xml|txt))/i then script("https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/Chigua_Clean.js") with tag="Chigua_Clean", timeout=60, requires_body=true
 
-response if ${url} ~= /^https?:\/\/51cg1\.com(?!.*\.(css|js|png|jpe?g|gif|webp|svg|ico|woff2?|ttf|eot|mp[34]|webm|m3u8|ts|json|xml|txt))/i then script("https://raw.githubusercontent.com/Yuheng0101/X/main/Scripts/Chigua/Chigua_Clean.js") with tag="Chigua_Clean", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/51cg1\.com(?!.*\.(css|js|png|jpe?g|gif|webp|svg|ico|woff2?|ttf|eot|mp[34]|webm|m3u8|ts|json|xml|txt))/i then script("https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/Chigua_Clean.js") with tag="Chigua_Clean", timeout=60, requires_body=true
 
 [MITM]
 hostname = www.mrds66.com, hl365.com, 51cg1.com

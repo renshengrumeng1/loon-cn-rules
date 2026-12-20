@@ -6,7 +6,7 @@
 #!date = 2023-11-02
 
 [Script]
-http-request ^https?:\/\/bd-api\.kuwo\.cn\/api\/ucenter\/users\/pub.+uid=\d+&token= script-path=https://raw.githubusercontent.com/Yuheng0101/X/main/Tasks/Bdyy/bdyy.js, timeout=60, tag=BDYYCookie
+http-request ^https?:\/\/bd-api\.kuwo\.cn\/api\/ucenter\/users\/pub.+uid=\d+&token= script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/bdyy.js, timeout=60, tag=BDYYCookie
 
 [Mitm]
 hostname = bd-api.kuwo.cn

@@ -31,23 +31,23 @@ request if ${url} ~= /https:\/\/api.rr.tv\/storage\/business\/rootName\/app\/hom
 
 [Script]
 # RRTV_level_info
-response if ${url} ~= /^https?:\/\/api\.rr\.tv\/\w{3}\/level\/info/i then script("https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/rrtv_json.js") with enable=${rfrfuipk_enable}, tag="rrtv_json", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/api\.rr\.tv\/\w{3}\/level\/info/i then script("https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/rrtv_json.js") with enable=${rfrfuipk_enable}, tag="rrtv_json", timeout=60, requires_body=true
 # RRTV_去除首頁廣告
-response if ${url} ~= /https:\/\/api.rr.tv\/v3plus\/index\/channel\?pageNum=1&position=CHANNEL_INDEX/i then script("https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/rrtv_json.js") with enable=${rfrfuipk_enable}, tag="rrtv_json", timeout=60, requires_body=true
+response if ${url} ~= /https:\/\/api.rr.tv\/v3plus\/index\/channel\?pageNum=1&position=CHANNEL_INDEX/i then script("https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/rrtv_json.js") with enable=${rfrfuipk_enable}, tag="rrtv_json", timeout=60, requires_body=true
 # RRTV_去除廣場tab
-response if ${url} ~= /^https?:\/\/api\.rr\.tv\/app\/config\/h5NativeBar/i then script("https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/rrtv_json.js") with enable=${rfrfuipk_enable}, tag="rrtv_json", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/api\.rr\.tv\/app\/config\/h5NativeBar/i then script("https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/rrtv_json.js") with enable=${rfrfuipk_enable}, tag="rrtv_json", timeout=60, requires_body=true
 # RRTV_去除商城廣告
-response if ${url} ~= /^https?:\/\/api\.rr\.tv\/v3plus\/index\/channel\?pageNum=1&position=CHANNEL_MY/i then script("https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/rrtv_json.js") with enable=${rfrfuipk_enable}, tag="rrtv_json", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/api\.rr\.tv\/v3plus\/index\/channel\?pageNum=1&position=CHANNEL_MY/i then script("https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/rrtv_json.js") with enable=${rfrfuipk_enable}, tag="rrtv_json", timeout=60, requires_body=true
 # RRTV_Ad_List
-response if ${url} ~= /^https?:\/\/api\.rr\.tv\/user\/privilege\/list/i then script("https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/rrtv_json.js") with enable=${rfrfuipk_enable}, tag="rrtv_json", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/api\.rr\.tv\/user\/privilege\/list/i then script("https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/rrtv_json.js") with enable=${rfrfuipk_enable}, tag="rrtv_json", timeout=60, requires_body=true
 # RRTV_Ad_All
-response if ${url} ~= /^https?:\/\/api\.rr\.tv\/ad\/getAll/i then script("https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/rrtv_json.js") with enable=${rfrfuipk_enable}, tag="rrtv_json", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/api\.rr\.tv\/ad\/getAll/i then script("https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/rrtv_json.js") with enable=${rfrfuipk_enable}, tag="rrtv_json", timeout=60, requires_body=true
 # RRTV_Get_Drama
-response if ${url} ~= /^https?:\/\/api\.rr\.tv\/drama\/app\/get_combined_drama_detail/i then script("https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/rrtv_json.js") with enable=${rfrfuipk_enable}, tag="rrtv_json", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/api\.rr\.tv\/drama\/app\/get_combined_drama_detail/i then script("https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/rrtv_json.js") with enable=${rfrfuipk_enable}, tag="rrtv_json", timeout=60, requires_body=true
 # RRTV_Watch_V4
-response if ${url} ~= /https:\/\/api.rr.tv\/watch\/v4/i then script("https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/rrtv_json.js") with enable=${rfrfuipk_enable}, tag="rrtv_json", timeout=60, requires_body=true
+response if ${url} ~= /https:\/\/api.rr.tv\/watch\/v4/i then script("https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/rrtv_json.js") with enable=${rfrfuipk_enable}, tag="rrtv_json", timeout=60, requires_body=true
 # RRTV_User_Info
-response if ${url} ~= /https:\/\/api.rr.tv\/user\/profile/i then script("https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/rrtv_json.js") with enable=${rfrfuipk_enable}, tag="rrtv_json", timeout=60, requires_body=true
+response if ${url} ~= /https:\/\/api.rr.tv\/user\/profile/i then script("https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/rrtv_json.js") with enable=${rfrfuipk_enable}, tag="rrtv_json", timeout=60, requires_body=true
 
 
 

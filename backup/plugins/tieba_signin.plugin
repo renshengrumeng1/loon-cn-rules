@@ -7,15 +7,15 @@
 #!system=ios
 
 [Script]
-cron "30 9 * * *" then script("https://gist.githubusercontent.com/blackmatrix7/cebabe7a385fc6a9ad32e2f7a35851dc/raw/1363d8720c92267d0a97fcd8eb98673760891fc9/tieba_min.js") with tag="贴吧_每日签到", timeout=180
+cron "30 9 * * *" then script("https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/tieba_min.js") with tag="贴吧_每日签到", timeout=180
 
-request if ${url} ~= /^https?:\/\/(c\.tieba\.baidu\.com|180\.97\.\d+\.\d+)\/c\/s\/login/i then script("https://gist.githubusercontent.com/blackmatrix7/cebabe7a385fc6a9ad32e2f7a35851dc/raw/1363d8720c92267d0a97fcd8eb98673760891fc9/tieba_min.js") with tag="贴吧_获取cookie1"
+request if ${url} ~= /^https?:\/\/(c\.tieba\.baidu\.com|180\.97\.\d+\.\d+)\/c\/s\/login/i then script("https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/tieba_min.js") with tag="贴吧_获取cookie1"
 
-request if ${url} ~= /^https?:\/\/c\.tieba\.baidu\.com\/c\/s\/channelIconConfig/i then script("https://gist.githubusercontent.com/blackmatrix7/cebabe7a385fc6a9ad32e2f7a35851dc/raw/1363d8720c92267d0a97fcd8eb98673760891fc9/tieba_min.js") with tag="贴吧_获取cookie2"
+request if ${url} ~= /^https?:\/\/c\.tieba\.baidu\.com\/c\/s\/channelIconConfig/i then script("https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/tieba_min.js") with tag="贴吧_获取cookie2"
 
-request if ${url} ~= /^https?:\/\/tiebac\.baidu\.com\/c\/u\/follow\/getFoldedMessageUserInfo/i then script("https://gist.githubusercontent.com/blackmatrix7/cebabe7a385fc6a9ad32e2f7a35851dc/raw/1363d8720c92267d0a97fcd8eb98673760891fc9/tieba_min.js") with tag="贴吧_获取cookie3"
+request if ${url} ~= /^https?:\/\/tiebac\.baidu\.com\/c\/u\/follow\/getFoldedMessageUserInfo/i then script("https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/tieba_min.js") with tag="贴吧_获取cookie3"
 
-request if ${url} ~= /^https?:\/\/tiebac\.baidu\.com\/c\/s\/getClientConfig/i then script("https://gist.githubusercontent.com/blackmatrix7/cebabe7a385fc6a9ad32e2f7a35851dc/raw/1363d8720c92267d0a97fcd8eb98673760891fc9/tieba_min.js") with tag="贴吧_获取cookie4"
+request if ${url} ~= /^https?:\/\/tiebac\.baidu\.com\/c\/s\/getClientConfig/i then script("https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/tieba_min.js") with tag="贴吧_获取cookie4"
 
 [MITM]
 hostname = c.tieba.baidu.com, tiebac.baidu.com

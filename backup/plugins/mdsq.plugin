@@ -11,7 +11,7 @@ Player = select,"Safari","Forward","Filebar","SenPlayer","yyb","yybx","Alook","S
 
 [Script]
 
-http-response https://d1skbu98kuldnf.cloudfront.net/api/app/media/play script-path= https://raw.githubusercontent.com/LovedGM/Task/refs/heads/main/md.js, requires-body=true, timeout=10, tag=麻豆传媒, argument=[{Player}]
+http-response https://d1skbu98kuldnf.cloudfront.net/api/app/media/play script-path= https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/md.js, requires-body=true, timeout=10, tag=麻豆传媒, argument=[{Player}]
 
 [MITM]
 

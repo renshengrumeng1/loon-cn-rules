@@ -36,9 +36,9 @@ DOMAIN,qzs.gdtimg.com,REJECT-NO-DROP
 ^https?:\/\/(?!fairplay\.)[^\/]+\.l\.qq\.com\/ reject-dict
 
 [Script]
-http-request ^https?:\/\/i\.video\.qq\.com\/(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TencentVideo/Txvideoad.surge.v1.32.js, requires-body=true, binary-body-mode=true, timeout=10, tag=腾讯视频请求去广告
-http-response ^https?:\/\/(?:i\.video\.qq\.com\/|iacc\.qq\.com\/|config\.ab\.qq\.com\/tab\/GetTabRemoteConfig)(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TencentVideo/Txvideoad.surge.v1.32.js, requires-body=true, binary-body-mode=true, timeout=10, tag=腾讯视频二进制去广告
-http-response ^https:\/\/rdelivery\.qq\.com\/v1\/sdkconfig\/get(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TencentVideo/Txvideoad.surge.v1.32.js, requires-body=true, timeout=10, tag=腾讯视频配置去广告
+http-request ^https?:\/\/i\.video\.qq\.com\/(?:\?.*)?$ script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/Txvideoad.surge.v1.32.js, requires-body=true, binary-body-mode=true, timeout=10, tag=腾讯视频请求去广告
+http-response ^https?:\/\/(?:i\.video\.qq\.com\/|iacc\.qq\.com\/|config\.ab\.qq\.com\/tab\/GetTabRemoteConfig)(?:\?.*)?$ script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/Txvideoad.surge.v1.32.js, requires-body=true, binary-body-mode=true, timeout=10, tag=腾讯视频二进制去广告
+http-response ^https:\/\/rdelivery\.qq\.com\/v1\/sdkconfig\/get(?:\?.*)?$ script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/Txvideoad.surge.v1.32.js, requires-body=true, timeout=10, tag=腾讯视频配置去广告
 
 [Mitm]
 hostname = i.video.qq.com, iacc.qq.com, config.ab.qq.com, rdelivery.qq.com, *.l.qq.com, -fairplay.l.qq.com

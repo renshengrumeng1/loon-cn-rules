@@ -26,10 +26,10 @@ response if ${url} ~= /^https:\/\/nsringo\.github\.io\/api\/TVKit(?:\?.*)?$/i th
 ^https?:\/\/play-edge-cdn\.itunes\.apple\.com header https://play-edge.itunes.apple.com
 
 [Script]
-http-request ^https:\/\/nsringo\.github\.io\/api\/(?:get|set|delete)(?:\?.*)?$ requires-body=1, script-path=https://github.com/NSNanoCat/PreferencePanes/releases/download/v1.3.1/api.js, tag=PreferencePanes.API
-http-request ^https?:\/\/uts-api\.itunes\.apple\.com\/uts\/(v1|v2|v3)\/ script-path=https://github.com/NSRingo/TVKit/releases/download/v4.0.0/request.bundle.js, requires-body=1, tag=📺 TVKit.uts.request, argument=[{ThirdParty},{isWorkaroundSSLPinning},{Locale.Default},{LumenKey},{Storage},{LogLevel}]
-http-response ^https?:\/\/uts-api\.itunes\.apple\.com\/uts\/(v1|v2|v3)\/ script-path=https://github.com/NSRingo/TVKit/releases/download/v4.0.0/response.bundle.js, requires-body=1, tag=📺 TVKit.uts.response, argument=[{ThirdParty},{isWorkaroundSSLPinning},{Locale.Default},{LumenKey},{Storage},{LogLevel}]
-http-request ^https?:\/\/umc-tempo-api\.apple\.com\/(v1|v2|v3)\/ script-path=https://github.com/NSRingo/TVKit/releases/download/v4.0.0/request.bundle.js, requires-body=1, tag=📺 TVKit.umc.request
+http-request ^https:\/\/nsringo\.github\.io\/api\/(?:get|set|delete)(?:\?.*)?$ requires-body=1, script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/api.js, tag=PreferencePanes.API
+http-request ^https?:\/\/uts-api\.itunes\.apple\.com\/uts\/(v1|v2|v3)\/ script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/NSRingo-request.bundle.js, requires-body=1, tag=📺 TVKit.uts.request, argument=[{ThirdParty},{isWorkaroundSSLPinning},{Locale.Default},{LumenKey},{Storage},{LogLevel}]
+http-response ^https?:\/\/uts-api\.itunes\.apple\.com\/uts\/(v1|v2|v3)\/ script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/NSRingo-response.bundle.js, requires-body=1, tag=📺 TVKit.uts.response, argument=[{ThirdParty},{isWorkaroundSSLPinning},{Locale.Default},{LumenKey},{Storage},{LogLevel}]
+http-request ^https?:\/\/umc-tempo-api\.apple\.com\/(v1|v2|v3)\/ script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/NSRingo-request.bundle.js, requires-body=1, tag=📺 TVKit.umc.request
 
 [MITM]
 hostname = uts-api.itunes.apple.com, umc-tempo-api.apple.com, play-cdn.itunes.apple.com, play-edge-cdn.itunes.apple.com, nsringo.github.io

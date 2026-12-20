@@ -5,7 +5,7 @@
 #!author=89996462
 
 [Script]
-http-response ^https:\/\/i\.weread\.qq\.com\/pay\/memberCardSummary requires-body=1,script-path=https://raw.githubusercontent.com/89996462/Quantumult-X/main/ycdz/txwxds.js
+http-response ^https:\/\/i\.weread\.qq\.com\/pay\/memberCardSummary requires-body=1,script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/txwxds.js
 
 [MITM] 
 hostname=i.weread.qq.com

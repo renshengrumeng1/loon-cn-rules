@@ -3,9 +3,9 @@
 #!icon=https://github.com/Toperlock/Quantumult/raw/main/icon/Doraemon/Doraemon-1061.png
 
 [Script]
-response if ${url} ~= /^https?:\/\/api.manxinao.com\/api\/User\/getBalance/i then script("https://raw.githubusercontent.com/WeiGiegie/666/main/hhmh.js") with tag="hhmh", timeout=60, requires_body=true
+response if ${url} ~= /^https?:\/\/api.manxinao.com\/api\/User\/getBalance/i then script("https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/hhmh.js") with tag="hhmh", timeout=60, requires_body=true
 
-request if ${url} ~= /^https?:\/\/api.manxinao.com\/api\/Commodity\/(buychapter|chadetail)/i then script("https://raw.githubusercontent.com/WeiGiegie/666/main/hhmh.js") with tag="hhmh", timeout=60
+request if ${url} ~= /^https?:\/\/api.manxinao.com\/api\/Commodity\/(buychapter|chadetail)/i then script("https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/hhmh.js") with tag="hhmh", timeout=60
 
 [MITM]
 hostname = api.manxinao.com
