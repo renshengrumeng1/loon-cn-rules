@@ -17,7 +17,11 @@ import hashlib
 import os
 import pathlib
 import sys
+import sys
 import urllib.request
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from js_selfhost import rewrite_js_refs
 
 ROOT = pathlib.Path(os.environ.get("REPO_ROOT", ".")).resolve()
 SIRI_URL = "https://raw.githubusercontent.com/SirilLM/siri-llm/main/Siri.LLM.lpx"
@@ -70,6 +74,10 @@ def main():
         return 1
     stocks = ("\n".join(sorted(merged)) + "\n").encode()
 
+    siri_text, n_js, js_failed = rewrite_js_refs(siri.decode("utf-8", "strict"), ROOT)
+    print(f"js self-host: {n_js} refs point at own repo, "
+          f"{len(js_failed)} mirror failures kept upstream")
+    siri = siri_text.encode()
     write_if_changed("backup/siri-llm.lpx", siri, "backup/siri-llm.lpx")
     write_if_changed("stocks.list", stocks, f"stocks.list ({len(merged)} rules)")
     return 0
