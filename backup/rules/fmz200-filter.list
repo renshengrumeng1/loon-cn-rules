@@ -1,5 +1,6 @@
-# fmz200 QX filter.list converted to Loon, source https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/filter/filter.list
-# qq.com and temu.com entries removed (Tencent trust / shopping site)
+# fmz200 filter.list converted to Loon (backup)
+# source: https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/filter/filter.list
+# excluded: Tencent trust domains, temu.com, mum
 DOMAIN-SUFFIX,v3.fstats.xyz,REJECT
 DOMAIN-SUFFIX,wss.haoyundmn.com,REJECT
 DOMAIN-SUFFIX,new.xiongzhangad.com,REJECT
@@ -161,6 +162,7 @@ DOMAIN,lookup.api.bsb.baidu.com,REJECT
 DOMAIN,proxy.safebrowsing.apple,REJECT
 DOMAIN,safebrowsing.g.applimg.com,REJECT
 DOMAIN,safebrowsing.googleapis.com,REJECT
+DOMAIN,safebrowsing.urlsec.qq.com,REJECT
 DOMAIN,token.safebrowsing.apple,REJECT
 DOMAIN,vs6.bj2ct.u3.ucweb.com,REJECT
 DOMAIN-SUFFIX,safebrowsing.apple,REJECT
@@ -564,6 +566,7 @@ DOMAIN-SUFFIX,novelapp.ixigua.com,REJECT
 DOMAIN-SUFFIX,default.ixigua.com,REJECT
 DOMAIN,msync-im1-vip6-std.easemob.com,REJECT
 DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,REJECT
+DOMAIN,api.iegadp.qq.com,REJECT
 DOMAIN-SUFFIX,byteorge.com,REJECT
 IP-CIDR,49.71.37.101/32,REJECT
 IP-CIDR,117.71.105.23/32,REJECT
@@ -899,6 +902,7 @@ DOMAIN-KEYWORD,kgipadstatbak.kugou.com,REJECT
 DOMAIN-KEYWORD,logwebs.kugou.com,REJECT
 DOMAIN-KEYWORD,tracker.kugou.com,REJECT
 DOMAIN-KEYWORD,trackercdnbj.kugou.com,REJECT
+DOMAIN-SUFFIX,oth.eve.mdt.qq.com,REJECT
 DOMAIN-SUFFIX,channel.fanxing.kugou.com,REJECT
 DOMAIN-SUFFIX,d.kugou.com,REJECT
 DOMAIN-SUFFIX,downmobile.kugou.com,REJECT
@@ -1106,6 +1110,7 @@ DOMAIN-KEYWORD,sdk.open.talk.getui.com,REJECT
 DOMAIN-KEYWORD,cm-10-35.getui.com,REJECT
 DOMAIN-KEYWORD,c-hzgt2.getui.com,REJECT
 DOMAIN-KEYWORD,me.api.moji.com,REJECT
+DOMAIN-KEYWORD,android.bugly.qq.com,REJECT
 DOMAIN-KEYWORD,av1.xdrig.com,REJECT
 DOMAIN-KEYWORD,adash.man.aliyuncs.com,REJECT
 DOMAIN,ad.api.moji.com,REJECT
@@ -1217,9 +1222,26 @@ DOMAIN,adcdn.tencentmusic.com,REJECT
 DOMAIN,adcdn6.tencentmusic.com,REJECT
 DOMAIN,adexpo.tencentmusic.com,REJECT
 DOMAIN,adclick.tencentmusic.com,REJECT
+DOMAIN,monitor.music.qq.com,REJECT
+DOMAIN,stat.y.qq.com,REJECT
+DOMAIN,tmead.y.qq.com,REJECT
+DOMAIN,oth.str.mdt.qq.com,REJECT
+DOMAIN,sdk.e.qq.com,REJECT
+DOMAIN,p.l.qq.com,REJECT
+DOMAIN,us.l.qq.com,REJECT
+DOMAIN,tangram.e.qq.com,REJECT
+DOMAIN,tmeadbak.y.qq.com,REJECT
 DOMAIN-SUFFIX,imtmp.net,REJECT
+DOMAIN,tmeadcomm.y.qq.com,REJECT
+DOMAIN-SUFFIX,rqd.qq.com,REJECT
+DOMAIN-SUFFIX,wup.imtt.qq.com,REJECT
+DOMAIN-SUFFIX,gdt.qq.com,REJECT
+DOMAIN-SUFFIX,android.rqd.qq.com,REJECT
+DOMAIN-SUFFIX,e.qq.com,REJECT
+DOMAIN-SUFFIX,v.gdt.qq.com,REJECT
 DOMAIN,amsweb-cdn-gz-1258344696.file.myqcloud.com,REJECT
 DOMAIN,wallpaper-1258344696.file.myqcloud.com,REJECT
+DOMAIN,xs.gdt.qq.com,REJECT
 IP-CIDR,120.222.240.171/32,REJECT
 DOMAIN,ad.qingting.fm,REJECT
 DOMAIN,adlaunch.qingting.fm,REJECT
@@ -1393,6 +1415,8 @@ DOMAIN-SUFFIX,gif.lu.sogoucdn.com,REJECT
 DOMAIN-SUFFIX,png.lu.sogoucdn.com,REJECT
 DOMAIN-SUFFIX,inte.theta.sogoucdn.com,REJECT
 DOMAIN-SUFFIX,dl.wan.sogoucdn.com,REJECT
+DOMAIN-SUFFIX,push-service-ios.sginput.qq.com,REJECT
+DOMAIN-SUFFIX,wxsnsdythumb.wxs.qq.com,REJECT
 DOMAIN,ads-shopping.shouqianba.com,REJECT
 DOMAIN,acs4baichuan.m.taobao.com,REJECT
 DOMAIN,adashxgc.ut.taobao.com,REJECT
@@ -1516,6 +1540,27 @@ DOMAIN-SUFFIX,click.tz.simba.taobao.com,REJECT
 DOMAIN-SUFFIX,stat.simba.taobao.com,REJECT
 DOMAIN-SUFFIX,m-adash.m.taobao.com,REJECT
 DOMAIN-SUFFIX,adashbc.m.taobao.com,REJECT
+DOMAIN-SUFFIX,activeqq.3g.qq.com,REJECT
+DOMAIN-SUFFIX,ad.qq.com,REJECT
+DOMAIN-SUFFIX,adping.qq.com,REJECT
+DOMAIN-SUFFIX,adpm.app.qq.com,REJECT
+DOMAIN-SUFFIX,adrdir.qq.com,REJECT
+DOMAIN-SUFFIX,adsclick.qq.com,REJECT
+DOMAIN-SUFFIX,adsense.html5.qq.com,REJECT
+DOMAIN-SUFFIX,adsfile.qq.com,REJECT
+DOMAIN-SUFFIX,adsgroup.qq.com,REJECT
+DOMAIN-SUFFIX,adshmct.qq.com,REJECT
+DOMAIN-SUFFIX,adshmmsg.qq.com,REJECT
+DOMAIN-SUFFIX,adslvfile.qq.com,REJECT
+DOMAIN-SUFFIX,adslvseed.qq.com,REJECT
+DOMAIN-SUFFIX,adsolution.imtt.qq.com,REJECT
+DOMAIN-SUFFIX,adsqqclick.qq.com,REJECT
+DOMAIN-SUFFIX,adstextview.qq.com,REJECT
+DOMAIN-SUFFIX,adsview.qq.com,REJECT
+DOMAIN-SUFFIX,adsview2.qq.com,REJECT
+DOMAIN-SUFFIX,adv.app.qq.com,REJECT
+DOMAIN-SUFFIX,adver.qq.com,REJECT
+DOMAIN-SUFFIX,analy.qq.com,REJECT
 DOMAIN-SUFFIX,rp.crasheye.cn,REJECT
 DOMAIN-SUFFIX,tencentmind.com,REJECT
 DOMAIN-SUFFIX,p.tencentmind.com,REJECT
@@ -1696,6 +1741,7 @@ DOMAIN-KEYWORD,insurance.lianwifi.com,REJECT
 DOMAIN-KEYWORD,config.51y5.net,REJECT
 DOMAIN-KEYWORD,static.wkanx.com,REJECT
 DOMAIN-KEYWORD,config.y5en.com,REJECT
+DOMAIN-SUFFIX,mi.gdt.qq.com,REJECT
 DOMAIN,taichi.51y5.net,REJECT
 DOMAIN-SUFFIX,dsp.youdao.com,REJECT
 DOMAIN-SUFFIX,union.youdao.com,REJECT
@@ -2161,6 +2207,7 @@ DOMAIN-SUFFIX,gg.uuu9.com,REJECT
 DOMAIN-SUFFIX,adm.myzaker.com,REJECT
 DOMAIN-SUFFIX,ggs.myzaker.com,REJECT
 DOMAIN-SUFFIX,push-android.myzaker.com,REJECT
+USER-AGENT,AVOS*,REJECT
 DOMAIN,appcloud.zhihu.com,REJECT
 DOMAIN,appcloud2.in.zhihu.com,REJECT
 DOMAIN,mqtt.zhihu.com,REJECT
