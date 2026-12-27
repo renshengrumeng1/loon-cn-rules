@@ -2,6 +2,7 @@
 #!desc=中国移动 App 全方位去广告净化 + 每日多账号自动签到二合一，内置「我的 → 我的服务 → 净化设置」开关与账号管理界面（原作者 Tag36 / ZenmoFeiShi，Surge 模块转 Loon 版）。抓 CK：打开移动 App 登录逛「我的」自动抓，抓完可在插件参数关 capture。签到每天 08:05 自动跑。（v2 修复 Loon 签到请求超时）
 #!author=Tag36（转 Loon 版）
 #!homepage=https://github.com/Tag36/Surge
+#!icon=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/plugins/CMCC-logo.png
 
 [Argument]
 capture = switch,true,tag=签到 CK 抓包开关,desc=开启自动抓 CK；抓完所有账号后可关闭
