@@ -1,0 +1,35 @@
+#!name=中国移动 · 净化与签到
+#!desc=中国移动 App 全方位去广告净化 + 每日多账号自动签到二合一，内置「我的 → 我的服务 → 净化设置」开关与账号管理界面（原作者 Tag36 / ZenmoFeiShi，Surge 模块转 Loon 版）。抓 CK：打开移动 App 登录逛「我的」自动抓，抓完可在插件参数关 capture。签到每天 08:05 自动跑。
+#!author=Tag36（转 Loon 版）
+#!homepage=https://github.com/Tag36/Surge
+
+[Argument]
+capture = switch,true,tag=签到 CK 抓包开关,desc=开启自动抓 CK；抓完所有账号后可关闭
+HideTopFamily = switch,false,tag=隐藏首页顶部「爱家」
+HideTopAge = switch,false,tag=隐藏首页顶部「网龄」
+HideTopPhone = switch,false,tag=隐藏首页顶部「手机」
+HideTopNearby = switch,false,tag=隐藏首页顶部「附近厅」
+HideTopAI = switch,false,tag=隐藏首页顶部「AI 尝鲜」
+HideTopEnterprise = switch,false,tag=隐藏首页顶部「政企」
+HideBottomAI = switch,true,tag=隐藏底部 AI 入口
+HideBottomVideo = switch,false,tag=隐藏底部视频入口
+
+[Rewrite]
+^https?://client\.app\.coc\.10086\.cn/biz-orange/DN/init/startInit - reject
+^https://h\.app\.coc\.10086\.cn/cmccpure/icon\.png https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/plugins/cmcc-icon.png 302
+^https://h\.app\.coc\.10086\.cn/cmccpure/comm_sel\.png https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/plugins/cmcc-comm_sel.png 302
+^https://h\.app\.coc\.10086\.cn/cmccpure/comm_unsel\.png https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/plugins/cmcc-comm_unsel.png 302
+
+[Script]
+http-response ^https://(client|h)\.app\.coc\.10086\.cn/biz-orange/(DN/init/getNavigation|DN/bottomNavigationService/getNavigationInfo|DN/homePage/getTopAreaList|DN/titleBar/getIcon|DN/multipleInterfaces/aggregationData|DN/myPageNew/getMyPageNew|DN/mypage/getMyPageWaterFall|DH/MyPage/getFamilyCube|SHS/codeTable/getHomeCodeTableList|SHS/codeTable/getPointConfiqUration|DH/toast/august/getToast|DH/message_query/index/getLatestPushMsg|DH/msg/ph/unReadTotal|DN/searchWord/getSearchWordInfo)(\?|$) script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/cmcc-ad-clean.js, requires-body=true, timeout=60, tag=CMCC-Ad-Clean, argument=[{capture},{HideTopFamily},{HideTopAge},{HideTopPhone},{HideTopNearby},{HideTopAI},{HideTopEnterprise},{HideBottomAI},{HideBottomVideo}]
+http-request ^https://h\.app\.coc\.10086\.cn/cmccpure/(settings|save|reset|clear_sign)(\?|$) script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/cmcc-ad-clean.js, requires-body=true, timeout=10, tag=CMCC-Pure-Settings, argument=[{capture},{HideTopFamily},{HideTopAge},{HideTopPhone},{HideTopNearby},{HideTopAI},{HideTopEnterprise},{HideBottomAI},{HideBottomVideo}]
+cron "5 8 * * *" script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/cmcc_sign.js, timeout=180, enabled=true, tag=中国移动签到
+http-request ^https://wx\.10086\.cn/qwhdhub/api/mark/ script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/cmcc_sign.js, requires-body=false, timeout=60, tag=CMCC-Mark-Req, argument=[{capture}]
+http-response ^https://wx\.10086\.cn/qwhdhub/qwhdmark/ script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/cmcc_sign.js, requires-body=false, timeout=60, tag=CMCC-Mark-Res, argument=[{capture}]
+http-request ^https://wx\.10086\.cn/qwhdsso/appTokenLogin script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/cmcc_sign.js, requires-body=true, timeout=60, tag=CMCC-TokenLogin-Req, argument=[{capture}]
+http-response ^https://wx\.10086\.cn/qwhdsso/appTokenLogin script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/cmcc_sign.js, requires-body=true, timeout=60, tag=CMCC-TokenLogin-Res, argument=[{capture}]
+http-request ^https://client\.app\.coc\.10086\.cn/biz-orange/LN/.+autoLogin script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/cmcc_sign.js, requires-body=true, timeout=60, tag=CMCC-AutoLogin-Req, argument=[{capture}]
+http-response ^https://client\.app\.coc\.10086\.cn/biz-orange/LN/.+autoLogin script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/cmcc_sign.js, requires-body=true, timeout=60, tag=CMCC-AutoLogin-Res, argument=[{capture}]
+
+[MITM]
+hostname = client.app.coc.10086.cn, h.app.coc.10086.cn, wx.10086.cn
