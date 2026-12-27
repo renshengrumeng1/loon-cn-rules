@@ -1,0 +1,11 @@
+#!name=番茄探针(临时-听按钮)
+#!desc=临时探针 2026-12-27：只提取听书/悬浮相关字段名与开关值，不记录 token/正文。查完删除。
+#!author=Muse临时
+#!homepage=https://github.com/renshengrumeng1/loon-cn-rules
+
+[Script]
+http-response ^https:\/\/(api5-normal-hl|api5-normal-sinfonlineb)\.fqnovel\.com\/ script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/fanqie-probe-tmp.js, requires-body=true, timeout=10, tag=番茄探针-主接口
+http-response ^https:\/\/reading-hl\.snssdk\.com\/ script-path=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/scripts/js/fanqie-probe-tmp.js, requires-body=true, timeout=10, tag=番茄探针-reading
+
+[MITM]
+hostname = api5-normal-hl.fqnovel.com, api5-normal-sinfonlineb.fqnovel.com, reading-hl.snssdk.com
