@@ -6,7 +6,7 @@
 #!loon_version=3.5.0(969)
 #!author=Peng-YM
 #!homepage=https://github.com/sub-store-org/Sub-Store
-#!icon=https://raw.githubusercontent.com/58xinian/icon/master/Sub-Store1.png
+#!icon=https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/plugins/LoonParser.png
 #!type=parser
 
 [Argument]
