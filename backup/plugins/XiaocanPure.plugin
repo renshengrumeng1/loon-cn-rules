@@ -1,6 +1,7 @@
 #!name = Hey小蚕霸王餐！
 #!desc = v17：支持小蚕霸王餐 3.23.8。修复：收窄拦截范围，避免影响地铁乘车码等其他 App，补上 QuanX 漏拦的广告图。自定义：插件参数「去掉首页金刚区」「金刚区保留」。
 #!author = Hey-sayiwanna
+#!icon = https://raw.githubusercontent.com/renshengrumeng1/loon-cn-rules/main/backup/plugins/XiaoCan.png
 #!homepage = https://github.com/Hey-sayiwanna/Surge-Modules
 #!system = iOS,iPadOS
 #!loon_version = 3.2.1(734)
