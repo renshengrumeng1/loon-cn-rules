@@ -2,7 +2,7 @@
 /*
 @Name：中国移动签到
 @Author：TG@ZenMoFiShi
-@Version：1.0.0
+@Version：1.0.1（Loon 修复：timeout 毫秒单位/去 Surge 专有参数/登录页重试）
 [rewrite_local]
 ^https:\/\/wx\.10086\.cn\/qwhdhub\/api\/mark\/ url script-request-header https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/cmcc_sign.js?v=1.0.0
 ^https:\/\/wx\.10086\.cn\/qwhdhub\/qwhdmark\/ url script-response-header https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/cmcc_sign.js?v=1.0.0
@@ -93,23 +93,29 @@ hostname = wx.10086.cn, client.app.coc.10086.cn
         return new Promise(function (resolve, reject) {
           var followRedirect = !(opts && opts.opts && opts.opts.redirection === false);
           var baseHeaders = Object.assign({}, (opts && opts.headers) || {});
-          var timeoutSec = opts && opts.timeout ? opts.timeout / 1000 : 15;
+          // Loon $httpClient 的 timeout 单位是毫秒（官方文档，默认 5000ms）；
+          // Surge 是秒。原兼容层按秒传 15，在 Loon 上等于 15ms 超时，请求瞬间失败。
+          var timeoutMs = opts && opts.timeout ? opts.timeout : 15000;
+          var isLoon = typeof g.$loon !== "undefined";
+          var timeoutVal = isLoon ? timeoutMs : timeoutMs / 1000;
           function send(url, method, body, hops, accCookies) {
             var m = (method || "GET").toLowerCase();
             var req = {
               url: url,
               headers: Object.assign({}, baseHeaders),
-              timeout: timeoutSec,
+              timeout: timeoutVal,
               "auto-cookie": false,
-              "auto-redirect": false,
-              "full-header-mode": true
+              "auto-redirect": false
             };
             if (body !== undefined && body !== null && m !== "get" && m !== "head") {
               req.body = body;
             }
             var fn = g.$httpClient[m] || g.$httpClient.get;
             fn.call(g.$httpClient, req, function (err, resp, data) {
-              if (err) return reject({ error: String(err) });
+              if (err) {
+                var host = (url.match(/^https?:\/\/([^\/]+)/) || [])[1] || url;
+                return reject(new Error("请求失败 " + host + "：" + String(err)));
+              }
               var status = resp ? (resp.status || resp.statusCode || 0) : 0;
               var norm = normalizeRespHeaders(resp && resp.headers, accCookies);
               var isRedirect = status === 301 || status === 302 || status === 303 || status === 307 || status === 308;
@@ -752,16 +758,29 @@ async function cmccGetLoginPage(st) {
     var channelId = st.channelId || CMCC_CHANNEL;
     var actUrl = CMCC_BASE + "/" + CMCC_HUB + "/qwhdmark/" + activityId + "?channelId=" + channelId;
     var loginUrl = CMCC_BASE + "/qwhdsso/login?dlwmh=true&actUrl=" + encodeURIComponent(actUrl);
-    var res = await $task.fetch({
-        url: loginUrl,
-        method: "GET",
-        headers: {
-            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-            "Accept-Language": "zh-CN,zh-Hans;q=0.9",
-            "User-Agent": st.h5Ua || CMCC_H5_UA
+    var res = null;
+    var lastErr = null;
+    for (var attempt = 0; attempt < 3; attempt++) {
+        try {
+            res = await $task.fetch({
+                url: loginUrl,
+                method: "GET",
+                headers: {
+                    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+                    "Accept-Language": "zh-CN,zh-Hans;q=0.9",
+                    "User-Agent": st.h5Ua || CMCC_H5_UA
+                }
+            });
+            if (res.statusCode >= 200 && res.statusCode < 300) break;
+            lastErr = new Error("登录页 HTTP " + res.statusCode);
+            res = null;
+        } catch (e) {
+            lastErr = e;
+            res = null;
         }
-    });
-    if (res.statusCode < 200 || res.statusCode >= 300) throw new Error("登录页 HTTP " + res.statusCode);
+        if (attempt < 2) await cmccSleep(2000);
+    }
+    if (!res) throw lastErr || new Error("登录页请求失败");
     var html = String(res.body || "");
     var m = /loginPath\s*=\s*['"]([^'"]+)['"]/.exec(html);
     if (!m) m = /(\/appTokenLogin\?sid=[A-Za-z0-9]+)/.exec(html);
