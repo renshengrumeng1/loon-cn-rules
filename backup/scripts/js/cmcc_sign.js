@@ -2,7 +2,7 @@
 /*
 @Name：中国移动签到
 @Author：TG@ZenMoFiShi
-@Version：1.0.1（Loon 修复：timeout 毫秒单位/去 Surge 专有参数/登录页重试）
+@Version：1.0.2（Loon 修复：cookie jar 带登录流程 cookie 到活动页/会话 token 提取兜底）
 [rewrite_local]
 ^https:\/\/wx\.10086\.cn\/qwhdhub\/api\/mark\/ url script-request-header https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/cmcc_sign.js?v=1.0.0
 ^https:\/\/wx\.10086\.cn\/qwhdhub\/qwhdmark\/ url script-response-header https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/cmcc_sign.js?v=1.0.0
@@ -47,6 +47,44 @@ hostname = wx.10086.cn, client.app.coc.10086.cn
       if (loc.charAt(0) === "/") return m[1] + loc;
       var dir = (m[2] || "/").replace(/[^\/]*$/, "");
       return m[1] + dir + loc;
+    }
+    // Cookie jar（按 host 分开）：Loon auto-cookie=false 时脚本必须自己存用 cookie。
+    // 原 QX/Surge 环境会自动存用；没有 jar 时登录流程各步下发的 cookie 带不到下一步，
+    // 活动页就不下发 QWHD_SESSION_TOKEN（2026-12-27 实测三步全 200 仍失败）。
+    var cookieJar = {};
+    function jarHost(url) {
+      var m = /^https?:\/\/([^\/:]+)/i.exec(url || "");
+      return m ? m[1].toLowerCase() : "";
+    }
+    function jarStore(url, setCookies) {
+      var host = jarHost(url);
+      if (!host || !setCookies || !setCookies.length) return;
+      var jar = cookieJar[host] || (cookieJar[host] = {});
+      for (var i = 0; i < setCookies.length; i++) {
+        var seg = String(setCookies[i] || "").split(";")[0].trim();
+        var eq = seg.indexOf("=");
+        if (eq < 1) continue;
+        var k = seg.slice(0, eq).trim();
+        var v = seg.slice(eq + 1).trim();
+        if (!k) continue;
+        if (!v || v === "deleted") delete jar[k];
+        else jar[k] = v;
+      }
+    }
+    function jarCookieHeader(url, explicit) {
+      var jar = cookieJar[jarHost(url)] || {};
+      var merged = {};
+      var order = [];
+      function put(k, v) { if (!(k in merged)) order.push(k); merged[k] = v; }
+      Object.keys(jar).forEach(function (k) { put(k, jar[k]); });
+      if (explicit) {
+        String(explicit).split(";").forEach(function (part) {
+          var seg = part.trim();
+          var eq = seg.indexOf("=");
+          if (eq >= 1) put(seg.slice(0, eq).trim(), seg.slice(eq + 1).trim());
+        });
+      }
+      return order.map(function (k) { return k + "=" + merged[k]; }).join("; ");
     }
     function normalizeRespHeaders(raw, inheritedCookies) {
       var out = {};
@@ -100,9 +138,16 @@ hostname = wx.10086.cn, client.app.coc.10086.cn
           var timeoutVal = isLoon ? timeoutMs : timeoutMs / 1000;
           function send(url, method, body, hops, accCookies) {
             var m = (method || "GET").toLowerCase();
+            var sendHeaders = Object.assign({}, baseHeaders);
+            var explicitCookie = "";
+            Object.keys(sendHeaders).forEach(function (hk) {
+              if (hk.toLowerCase() === "cookie") { explicitCookie = sendHeaders[hk]; delete sendHeaders[hk]; }
+            });
+            var cookieHeader = jarCookieHeader(url, explicitCookie);
+            if (cookieHeader) sendHeaders["Cookie"] = cookieHeader;
             var req = {
               url: url,
-              headers: Object.assign({}, baseHeaders),
+              headers: sendHeaders,
               timeout: timeoutVal,
               "auto-cookie": false,
               "auto-redirect": false
@@ -118,6 +163,7 @@ hostname = wx.10086.cn, client.app.coc.10086.cn
               }
               var status = resp ? (resp.status || resp.statusCode || 0) : 0;
               var norm = normalizeRespHeaders(resp && resp.headers, accCookies);
+              jarStore(url, norm.cookies);
               var isRedirect = status === 301 || status === 302 || status === 303 || status === 307 || status === 308;
               if (followRedirect && isRedirect && norm.location && hops < 5 && (m === "get" || m === "head" || status === 303)) {
                 var nextUrl = resolveRedirectUrl(url, norm.location);
@@ -915,18 +961,38 @@ async function cmccEstablish(key, st, force) {
         st.jwt = String(data.jwt);
         st.jwtAt = now;
     }
-    var res = await $task.fetch({
-        url: data.url,
-        method: "GET",
-        headers: {
-            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-            "Accept-Language": "zh-CN,zh-Hans;q=0.9",
-            "User-Agent": st.h5Ua || CMCC_H5_UA
+    var map = null;
+    var lastStatus = 0;
+    for (var actTry = 0; actTry < 2; actTry++) {
+        var res = await $task.fetch({
+            url: data.url,
+            method: "GET",
+            headers: {
+                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+                "Accept-Language": "zh-CN,zh-Hans;q=0.9",
+                "User-Agent": st.h5Ua || CMCC_H5_UA
+            }
+        });
+        lastStatus = res.statusCode;
+        if (res.statusCode < 200 || res.statusCode >= 400) throw new Error("活动页 HTTP " + res.statusCode);
+        map = cmccCookieMap(cmccHeader(res.headers, "set-cookie"));
+        // cookie 名大小写兜底
+        Object.keys(map).forEach(function (k) {
+            if (k.toLowerCase() === "qwhd_session_token" && !map.QWHD_SESSION_TOKEN) map.QWHD_SESSION_TOKEN = map[k];
+            if (k.toLowerCase() === "qwhd_center_router" && !map.qwhd_center_router) map.qwhd_center_router = map[k];
+        });
+        if (!map.QWHD_SESSION_TOKEN) {
+            var bm = /QWHD_SESSION_TOKEN=([A-Za-z0-9._\-]+)/.exec(String(res.body || ""));
+            if (bm) map.QWHD_SESSION_TOKEN = bm[1];
         }
-    });
-    if (res.statusCode < 200 || res.statusCode >= 400) throw new Error("活动页 HTTP " + res.statusCode);
-    var map = cmccCookieMap(cmccHeader(res.headers, "set-cookie"));
-    if (!map.QWHD_SESSION_TOKEN) throw new Error("活动会话未下发 QWHD_SESSION_TOKEN");
+        if (map.QWHD_SESSION_TOKEN) break;
+        // 第一遍可能只下发路由 cookie，带 jar 再请求一次活动页
+        if (actTry === 0) await cmccSleep(1000);
+    }
+    if (!map.QWHD_SESSION_TOKEN) {
+        var names = Object.keys(map).join(",") || "无";
+        throw new Error("活动会话未下发 QWHD_SESSION_TOKEN（活动页 HTTP " + lastStatus + "，Set-Cookie 名：" + names + "）。若持续如此，请打开中国移动 App → 我的 → 签到有礼 进签到页补抓活动 CK 后再试");
+    }
     var parts = [];
     if (map.qwhd_center_router) parts.push("qwhd_center_router=" + map.qwhd_center_router);
     if (map.yx) parts.push("yx=" + map.yx);
